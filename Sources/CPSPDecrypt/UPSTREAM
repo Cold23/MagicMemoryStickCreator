@@ -1,0 +1,3 @@
+Copied from https://github.com/John-K/pspdecrypt at commit c156627db7634d395c380c0a9589130f603307fc
+(everything except pspdecrypt.cpp, the Makefile and its own libkirk copy).
+The shims in libkirk/ and openssl/ point it at CKirk's libkirk and at CommonCrypto.
