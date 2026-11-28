@@ -26,6 +26,13 @@ boot PSP-3000 units with a later 9C, a 9D, or a date code starting with 0 or 1. 
 the sticker under the battery. For a PSP-1000 or an early PSP-2000, turn on **legacy IPL** under
 DDCv10.
 
+## Download
+
+Get the app from [Releases](https://github.com/Cold23/MagicMemoryStickCreator/releases/latest). It
+runs on macOS 14 or later, on Apple Silicon and Intel. The app is not notarized, so the first time
+you open it, macOS blocks it: open **System Settings → Privacy & Security** and click
+**Open Anyway**. The release notes explain this step by step.
+
 ## Build
 
 You need macOS 14 or later and the Xcode Command Line Tools.
@@ -148,5 +155,5 @@ probe and power setup that worked.
 - DDCv10 (DC-ARK): MeetPatty, Acid_Snake and the ARK-4 contributors. DDCv9: balika011. JigKick and
   the 6.61 firmware: Sony. None of these is included here; the app downloads them.
 
-Because it links libkirk and pspdecrypt, this port is GPLv3 if you distribute it. The original
-Windows project has no license file, so ask its author before you publish its images.
+Licensed under the GPLv3 (see [LICENSE](LICENSE)), because it links libkirk and pspdecrypt. The
+adapter pictures come from the original Windows project, which has no license file.
