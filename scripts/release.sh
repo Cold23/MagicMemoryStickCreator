@@ -13,8 +13,10 @@ fi
 VERSION=$VERSION scripts/build-app.sh
 OUT=dist/release
 rm -rf "$OUT" && mkdir -p "$OUT"
-ditto -c -k --keepParent "dist/Magic Memory Stick Creator.app" "$OUT/Magic-Memory-Stick-Creator-$VERSION.zip"
-ditto -c -k --keepParent dist/mmsc "$OUT/mmsc-$VERSION.zip"
+# Without extended attributes, the zips hold no ._ metadata files. The code signatures do not use them.
+ZIP="ditto -c -k --norsrc --noextattr --noqtn --noacl"
+$ZIP --keepParent "dist/Magic Memory Stick Creator.app" "$OUT/Magic-Memory-Stick-Creator-$VERSION.zip"
+(cd dist && $ZIP mmsc "release/mmsc-$VERSION.zip")
 (cd "$OUT" && shasum -a 256 *.zip > SHA256SUMS.txt)
 sed "s/@VERSION@/$VERSION/g" scripts/release-notes.md > "$OUT/notes.md"
 gh release create "v$VERSION" --target main --title "Magic Memory Stick Creator $VERSION" \
