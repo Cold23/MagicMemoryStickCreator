@@ -128,7 +128,9 @@ with the chosen MSID.
 
 Status: every media creator mode was built and verified on disk images with the real files
 (JigKick 6.20, DDCv9 9.06, ARK-4 v42069r206 with 6.61), and a DDCv9 card was made on a real 4 GB
-Memory Stick. No card has booted a PSP yet.
+Memory Stick. A DDCv10 card made by the app booted a real PSP-3000 (date code 9B) in service mode,
+and its **Install 6.61 ARK** option restored that PSP. The Baryon Sweeper README describes the
+probe and power setup that worked.
 
 ## Credits and license
 
